@@ -1,3 +1,8 @@
+<!-- ALIBODAMA_PROJECT_PREVIEW -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Alibodama/Alibodama/main/assets/projects/config-generator.svg" width="100%" alt="ConfigGenerator — ALIBODAMA project preview" />
+</div>
+
 [🇬🇧 English](README.md)　|　[🇮🇷 فارسی](README-FA.md)
 
 # ⚡ Config Generator V1.1 – Xray / V2Ray / Sing‑box
