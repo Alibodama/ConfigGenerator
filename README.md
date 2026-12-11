@@ -1,3 +1,5 @@
+[🇬🇧 English](README.md)　|　[🇮🇷 فارسی](README-FA.md)
+
 # ⚡ Config Generator V1.1 – Xray / V2Ray / Sing‑box
 
 A powerful browser‑based tool to create identical configuration files for **Xray**, **V2Ray**, and **Sing‑box** using **VLESS**, **VMess**, **Trojan**, or **Shadowsocks** protocols.  
